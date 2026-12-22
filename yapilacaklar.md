@@ -1,3 +1,4 @@
 # Yapılacaklar
 - Git öğren
-- Günde 20 sayfa oku
+
+- Günde 20 sayfa roman oku
